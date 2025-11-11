@@ -6,15 +6,15 @@ This project presents an end-to-end Power BI data analysis of digital sales tran
 
 ## Tools & Technologies Used
 
-- Power BI Desktop – Visualization and dashboard development
+- **Power BI Desktop** – Visualization and dashboard development
 
-- Power Query Editor – Data cleaning and transformation
+- **Power Query Editor** – Data cleaning and transformation
 
-- MS SQL Server – Data querying and aggregation
+- **MS SQL Server** – Data querying and aggregation
 
-- Excel (CSV) – Base source for raw sales transactions
+- **Excel** (CSV) – Base source for raw sales transactions
 
-- DAX (Data Analysis Expressions) – YTD, PYTD, and YoY performance calculations
+- **DAX** (Data Analysis Expressions) – YTD, PYTD, and YoY performance calculations
 
 ## Dataset Description
 
@@ -72,39 +72,39 @@ Assess overall digital sales performance and profitability while identifying top
 
 ### KPIs & Metrics:
 
-- YTD Sales: $11.53M (▼ -0.83%)
+- **YTD Sales:** $11.53M (▼ -0.83%)
 
-- YTD Profit: $1.34M (▲ +4.50%)
+- **YTD Profit:** $1.34M (▲ +4.50%)
 
-- YTD Quantity: 107.2K (▼ -7.29%)
+- **YTD Quantity:** 107.2K (▼ -7.29%)
 
-- Profit Margin: 11.58% (▲ +5.37%)
+- **Profit Margin:** 11.58% (▲ +5.37%)
 
 ###  Key Visuals:
 
-- Sales by Category: Furniture ($2.52M), Office Supplies ($6.92M), Technology ($2.10M)
+- **Sales by Category:** Furniture ($2.52M), Office Supplies ($6.92M), Technology ($2.10M)
 
 - YTD vs PYTD comparison by category with trend arrows
 
-- YTD Sales by Region: West (32.22%), East (28.42%), South (23.19%), Central (16.17%)
+- **YTD Sales by Region:** West (32.22%), East (28.42%), South (23.19%), Central (16.17%)
 
-- YTD Sales by Shipment Type: Standard (60.5%), Second Class (19.2%), First Class (15.1%), Same Day (5.2%)
+- **YTD Sales by Shipment Type:** Standard (60.5%), Second Class (19.2%), First Class (15.1%), Same Day (5.2%)
 
-- Top 5 Products: Staple Envelope ($57K), Staples ($52K), Easy-Staple Paper ($47K)
+- **Top 5 Products:** Staple Envelope ($57K), Staples ($52K), Easy-Staple Paper ($47K)
 
-- Bottom 5 Products: Eldon Jumbo ProFile ($0.38K), Xerox Blank Paper ($0.23K)
+- **Bottom 5 Products:** Eldon Jumbo ProFile ($0.38K), Xerox Blank Paper ($0.23K)
 
 ## Key Insights
 
-- Profit Growth Despite Sales Decline: A 4.5% increase in profit and 5.37% improvement in margin despite a small sales drop (-0.83%) suggests better pricing and cost optimization.
+- **Profit Growth Despite Sales Decline:** A 4.5% increase in profit and 5.37% improvement in margin despite a small sales drop (-0.83%) suggests better pricing and cost optimization.
 
-- Category Performance: Office Supplies led sales volume but experienced a minor YoY dip (-1.22%), while Furniture showed slight growth.
+- **Category Performance:** Office Supplies led sales volume but experienced a minor YoY dip (-1.22%), while Furniture showed slight growth.
 
-- Regional Concentration: West and East regions contributed over 60% of total revenue — focus required on improving Central and South regions.
+- **Regional Concentration:** West and East regions contributed over 60% of total revenue — focus required on improving Central and South regions.
 
-- Shipping Behavior: Standard Class is dominant, indicating customer preference for low-cost shipping options.
+- **Shipping Behavior:** Standard Class is dominant, indicating customer preference for low-cost shipping options.
 
-- Product Mix: High-performing stationery and office items boosted sales consistency, while certain tech products showed minimal contribution.
+- **Product Mix:** High-performing stationery and office items boosted sales consistency, while certain tech products showed minimal contribution.
 
 ## Screenshot
 
